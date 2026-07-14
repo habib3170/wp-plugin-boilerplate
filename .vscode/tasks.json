@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PHPCBF: Fix Current File",
+      "type": "shell",
+      "command": "${workspaceFolder}/vendor/bin/phpcbf",
+      "args": ["${file}"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "PHPCS: Check Current File",
+      "type": "shell",
+      "command": "${workspaceFolder}/vendor/bin/phpcs",
+      "args": ["${file}"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+	"editor.formatOnSave": true,
+	"phpsab.executablePathCS": "vendor/bin/phpcs",
+	"phpsab.executablePathCBF": "vendor/bin/phpcbf",
+	"phpsab.standard": "phpcs.xml.dist",
+	"phpsab.fixerEnable": false,
+	"phpsab.snifferEnable": false,
+
+	"eslint.workingDirectories": [{ "mode": "auto" }],
+	"eslint.validate": ["javascript", "javascriptreact"],
+
+	"[javascript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit"
+	},
+
+	"intelephense.environment.includePaths": ["${workspaceFolder}/vendor"],
+	"files.saveConflictResolution": "overwriteFileOnDisk",
+	"files.insertFinalNewline": false,
+	"files.trimFinalNewlines": false,
+	"files.autoSave": "off",
+	"emeraldwalk.runonsave": {
+		"commands": [
+			{
+				"match": "\\.php$",
+				"cmd": "${workspaceFolder}/vendor/bin/phpcbf ${file}"
+			}
+		]
+	}
+}
